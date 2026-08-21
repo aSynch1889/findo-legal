@@ -29,27 +29,27 @@
             <p class="meta">Last updated 21 August 2026</p>
 
             <h2>1. Who we are</h2>
-            <p>Findo is an on-device iOS app for viewing <strong>this device’s</strong> GPS position, saving places, playing back a local movement history, and triggering a local SOS alarm. It does <strong>not</strong> operate a live family location network. Sample “circle members” you may see in the app are demo data stored only on your phone.</p>
+            <p>Findo is a family location app. When you sign in, join a circle, and choose to share, Findo uploads the shared coordinate and related status to our service so it can be shown to other members of that same circle. This is not an advertising network.</p>
 
-            <h2>2. Information processed on this device</h2>
+            <h2>2. Information we process</h2>
             <ul>
-                <li><strong>Location:</strong> When you grant When-In-Use permission, Core Location is used to show you on the map, sample a local history, and compare your position to places you saved. Location is not uploaded to our servers (this build has no Findo cloud).</li>
-                <li><strong>Places and lists:</strong> Names, radii, and coordinates you enter stay in encrypted files in the app sandbox.</li>
-                <li><strong>Profile text:</strong> Display name and status you type stay on device.</li>
-                <li><strong>Purchase receipts:</strong> Apple StoreKit verifies subscriptions and lifetime unlock. We do not receive your full payment card details.</li>
+                <li><strong>Account:</strong> Your Apple sign-in identifier, optional relay email, display name, status, and privacy mode.</li>
+                <li><strong>Shared location:</strong> Coordinates, approximate address, speed, battery level, charging state, and timestamp that you choose to share. Before upload, Ghost Mode can blur or freeze the shared coordinate. Shared history is retained for up to 7 days on the free plan or 30 days on Premium.</li>
+                <li><strong>Circles and places:</strong> Circle membership, invite codes, saved places, and notification preferences.</li>
+                <li><strong>Notifications and purchases:</strong> APNs device tokens and Apple StoreKit signed transaction data for delivery and Premium entitlement checks. Apple handles payment details.</li>
             </ul>
 
-            <h2>3. What we do not do</h2>
-            <p>We do not sell location history to advertisers. We do not share your GPS with other people’s devices. We do not require an account. Uninstalling Findo deletes on-device app data subject to iOS backup settings.</p>
+            <h2>3. How sharing works</h2>
+            <p>Shared location and history are visible only to members of the circle you joined. We do not share it with advertisers or unrelated circles. You can pause sharing for a circle, leave a circle, or use Ghost Mode. With When-In-Use permission, the app uploads while it is active and successfully receives location updates; v1 does not request Always permission or run background location tracking.</p>
 
-            <h2>4. Notifications</h2>
-            <p>If you allow notifications, Findo may show <strong>local</strong> alerts (for example when this device appears to enter or leave a saved place while the app is running). These are not push messages to a family group.</p>
+            <h2>4. Notifications and SOS</h2>
+            <p>If you allow notifications, Findo may send circle events such as invite updates, geofence events, low-battery notices, and SOS alerts to other devices in your circle. An SOS includes your currently shared coordinate and address. Findo is not an official emergency service and does not contact 911 or emergency responders.</p>
 
-            <h2>5. Ghost Mode</h2>
-            <p>Fuzzy and Frozen modes only change how coordinates are shown <em>inside this app</em>. They are not anonymity against a remote viewer, because no remote viewer exists in this version.</p>
+            <h2>5. Your controls and deletion</h2>
+            <p>You can pause sharing, leave or be removed from a circle, and delete your account from Settings → Account → Delete Account. Account deletion immediately removes your account, memberships, device tokens, shared locations, and history from the service. Some local app data may remain until removed by iOS or the app.</p>
 
             <h2>6. Children</h2>
-            <p>Findo is not directed at children under 13. Do not use the app to track another person without their knowledge and consent.</p>
+            <p>Findo is not directed at children under 13. Do not add or monitor another person without their knowledge and consent.</p>
 
             <h2>7. Contact</h2>
             <p>Questions: <a href="mailto:9876018@gmail.com">9876018@gmail.com</a>.</p>
